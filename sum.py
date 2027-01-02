@@ -8,7 +8,7 @@ def examples(count):
     inputs = torch.rand((count, 2)) * 100
     inputs_x, inputs_y = inputs[:, 0], inputs[:, 1]
 
-    output = (inputs_x * inputs_y).unsqueeze(1)
+    output = (inputs_x + inputs_y).unsqueeze(1)
     return inputs, output
 
 inputs_train, outputs_train = examples(1000)
